@@ -92,7 +92,7 @@ A growing lab for classwork, coding experiments, operating-system concepts, and 
 ## Toolbox
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,html,css,sass,react,python,c,git,github,vscode,linux,neovim" alt="tech stack" />
+  <img src="https://skillicons.dev/icons?i=js,html,css,sass,react,python,c,git,github,vscode,linux,neovim,postgres,java,mysql,sqlite3,puppet,bash" alt="tech stack" />
 </p>
 
 ## GitHub stats
